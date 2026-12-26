@@ -1,0 +1,75 @@
+{
+  "name": "SVOI",
+  "slug": "svoi",
+  "tagline": "Manage VPN profiles across five platforms and switch between three cores on Windows",
+  "description": "SVOI is a desktop and mobile VPN client for people with an existing server configuration or subscription. On Windows, it requests the formats a provider offers for Xray, sing-box and Mihomo and stores them separately. Users can compare server latency and change cores without reimporting their subscription. The interface is in Russian. Builds are pre-release, features vary by platform and the iOS package requires signing.",
+  "categories": [
+    36
+  ],
+  "metadata": {
+    "sponsored": false,
+    "license": "MIT",
+    "version": null,
+    "date_app_added": "2026-12-26",
+    "date_last_released": null,
+    "date_last_commit": null,
+    "github_stars": 5,
+    "github_contributors": null,
+    "github_commits_this_year": null,
+    "github_issues_open": null,
+    "github_issues_closed_this_year": null,
+    "github_releases_this_year": null
+  },
+  "resources": {
+    "website": "https://svoi.space/en/",
+    "documentation": "https://github.com/1atex/svoi/blob/main/README.en.md",
+    "source_code": "https://github.com/1atex/svoi",
+    "logo": "https://raw.githubusercontent.com/1atex/svoi/7167a06af2c674b0cb8841e2b2412374e83a33fb/assets/svoi-icon.png",
+    "issues": "https://github.com/1atex/svoi/issues",
+    "releases": "https://github.com/1atex/svoi/releases",
+    "screenshots": [
+      "https://raw.githubusercontent.com/1atex/svoi/7167a06af2c674b0cb8841e2b2412374e83a33fb/docs/assets/connection-rc5.png",
+      "https://raw.githubusercontent.com/1atex/svoi/7167a06af2c674b0cb8841e2b2412374e83a33fb/docs/assets/android15-home.png",
+      "https://raw.githubusercontent.com/1atex/svoi/7167a06af2c674b0cb8841e2b2412374e83a33fb/docs/assets/ios10-connection.png"
+    ]
+  },
+  "features": [
+    {
+      "title": "Windows core selection",
+      "description": "Choose Xray, sing-box or Mihomo for a subscription that provides the matching profiles.",
+      "core_feature": true
+    },
+    {
+      "title": "Family profile transfer",
+      "description": "Copy a configured profile to another trusted Windows PC when the provider permits sharing. The transfer code is private and can contain credentials.",
+      "core_feature": true
+    },
+    {
+      "title": "Android quick controls",
+      "description": "Switch servers from the home screen widget or the active notification. Toggle the VPN from Quick Settings."
+    }
+  ],
+  "hosting": [
+    "standalone"
+  ],
+  "platforms": [
+    "windows",
+    "linux",
+    "macos",
+    "android",
+    "ios"
+  ],
+  "interface": [
+    "gui"
+  ],
+  "install": [
+    "binary"
+  ],
+  "manifests": {},
+  "notes": [],
+  "demo": {
+    "url": null,
+    "username": null,
+    "password": null
+  }
+}
